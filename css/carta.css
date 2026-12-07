@@ -277,3 +277,13 @@ html[data-motion="calm"] .plato--foto.revelar .plato__foto{ clip-path:none; }
   transition:transform 1300ms var(--ease-out) var(--d, 0ms);
 }
 
+.cabecera .faroles{
+    rigth:16px; gap:8px
+}
+.cabecera .farol{
+    width:clamp(64px, 10vw, 104px);
+}
+.cabecera .farol--chico{
+     width:clamp(48px, 7.5vw, 76px);
+     margin-top:0;
+}
