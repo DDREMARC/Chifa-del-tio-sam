@@ -428,3 +428,7 @@ body.xp{ padding-top:0; background:var(--noche-0); }
 --------------------------------------------------------- */
 html[data-motion="calm"] .sw-root .sw-stage{ transform:none; }
 html[data-motion="calm"] .dish__media img{ clip-path:none; transform:none; }
+
+.sw-root .sw-route {
+    display:none;
+}

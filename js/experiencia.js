@@ -32,8 +32,8 @@
   /* Escenas del recorrido (orden = orden de la película).
      scroll = alto de scroll en viewports; linger = la cámara "se posa" a mitad de escena. */
   const SCENES = [
-    { id: 'barrio', label: 'El barrio', accent: '#edb24d', scroll: 1.6, linger: 0.35 }, // copy = hero
-    {
+    { id: 'barrio', label: 'El barrio', accent: '#edb24d', scroll: 1.5, linger: 0.35 }, // copy = hero
+    /*{
       id: 'mercado', label: 'El mercado', accent: '#d9a441', scroll: 1.3,
       title: 'Todo empieza en el mercado.',
       body: 'Kion, cebolla china, sillao y arroz: la base de todo buen chifa.',
@@ -60,7 +60,7 @@
         primary: { label: 'Ver los clásicos', href: '#clasicos' },
         secondary: { label: 'Pedir por WhatsApp', href: 'https://wa.me/51987654321' },
       },
-    },
+    },*/
   ];
 
   const worldEl = document.getElementById('world');
@@ -213,7 +213,7 @@
     mountScrollWorld(worldEl, {
       nav: false,
       atmosphere: false,   // el cielo degradado del motor sobra: la escena ya trae su noche
-      hint: 'Desliza para entrar al barrio',
+      hint: 'Desliza para ver los clasicos',
       diveScroll: 1.3,
       connScroll: 0.9,
       sections,
