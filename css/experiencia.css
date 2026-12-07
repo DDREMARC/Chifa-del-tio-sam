@@ -413,7 +413,7 @@ body.xp{ padding-top:0; background:var(--noche-0); }
 --------------------------------------------------------- */
 @media (max-height:720px){
   .xp-hero{ padding-bottom:var(--s-9); }
-  .xp-hero__logo{ width:72px; margin-bottom:calc(var(--s-3) + var(--hueco)); }
+  .xp-hero__logo{ --logo:72px; margin-bottom:calc(var(--s-3) + var(--hueco)); }
 }
 @media (max-width:860px){
   .xp-hero{ padding-bottom:170px; }
