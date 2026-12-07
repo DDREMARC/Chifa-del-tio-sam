@@ -394,8 +394,8 @@ body.xp{ padding-top:0; background:var(--noche-0); }
   gap:clamp(var(--s-6), 8vw, var(--s-10));
   transform:translateX(-50%);
 }
-.cena .farol{ width:clamp(40px, 7vw, 64px); }
-.cena .farol--chico{ width:clamp(30px, 5vw, 48px); }
+.cena .farol{ width:clamp(60px, 10vw, 104px); }
+.cena .farol--chico{ width:clamp(44px, 7vw, 76px); }
 .cena__inner{ position:relative; z-index:1; max-width:760px; }
 .cena h2{ font-size:clamp(3rem, 9vw, 6rem); line-height:1; }
 .cena p{
